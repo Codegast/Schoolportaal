@@ -1,0 +1,478 @@
+2026-06-17 18:35:21,787 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-17 18:35:21,787 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-17 18:35:40,717 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:40] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-17 18:35:40,723 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:40] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:35:41,439 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:41] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__971066f7_dcb3_4763_9a57_2e25539a63d0__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:41,778 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:41] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3ba242d8_7d6c_4823_a94b_db2c03ad6ae2__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:41,783 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:41] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bfa8ddef_9f8b_461b_8a5e_2b8c36726fd3__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:41,830 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:41] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dc34631f_8808_46bf_85f8_a38dc72c7017__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:41,881 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:41] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4c7714d8_56b3_46ca_8a7e_863aeb60564f__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:41,881 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:41] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__08d765f7_c532_4d36_bb80_837399f93b83__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:57,030 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:35:57,343 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__86df99cb_de71_4187_961f_08772bf77fbe__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:57,417 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e20a6dc0_16d9_458e_9e74_691edc0479de__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:57,418 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b3881866_f4bd_4659_993a_6921f01bf182__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:57,423 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bef57936_6e22_435a_8976_fd67f65e87a9__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:57,434 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3e90237e_6566_4e23_8b43_50b7a8714324__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:57,435 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:57] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__21844be5_aeb1_4a83_9869_4f40f5528a26__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:58,880 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:58] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:35:58,957 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:58] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__327656f7_2a61_4108_9bc0_64061ea7aa08__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:59,137 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__628ab314_2760_43ca_89f3_2a08d77606fa__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:59,269 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__14226879_0cf4_4ea6_9371_74103ada9020__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:59,271 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f79d87c2_6a30_48ba_b57a_d2f606844d77__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:59,274 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8e710e1a_465e_4d98_9a5e_83484f545553__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:35:59,279 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:35:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e933b7e1_6fcf_4e45_909b_f2c32f3b50ae__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:01,942 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:01] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:36:02,020 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:02] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1f3a8d36_ee34_422d_b27f_b64db93ca97a__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:02,195 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:02] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__52df8e35_c674_461b_a729_a52dd3eaf6d3__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:02,327 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:02] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__40ca56e9_c932_4e83_8806_5cffdbf5ef73__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:02,332 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:02] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6f2d05d6_a25b_46ba_b074_0678ac7b31ba__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:02,334 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:02] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b99940f9_9add_4de9_a17b_4835f86a224a__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:02,335 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:02] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c1ce7339_8550_40dd_8d4d_c7b3ad153ed7__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:05,528 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:36:05,599 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__de1dbfe8_3de2_4e97_9cc6_7e05402b74b1__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:05,780 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__17b3667e_32c4_4580_96bb_e0b8be24b1b5__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:05,913 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9dd9dd8f_c7f1_42ba_988f_b9ce72ba46fc__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:05,914 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__22fd57c5_52e5_4e56_a993_df448c139180__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:05,915 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bc6fbd4c_c216_4119_ba3a_d18de26526dc__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:05,917 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:05] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__50f02c41_afc3_4172_89d3_5ba857b34071__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:08,316 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-17 18:36:08,318 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-17 18:36:08,462 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ee6034a9_35ab_4c38_820e_1c8502a1c8c2__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:08,564 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c360d510_c58a_4b18_bcff_ba033dffa62d__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:08,778 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0dee70cd_8059_4998_9d70_a7706759bc38__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:08,794 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__874459bc_c5a5_4f4b_b1f1_c2df5e8307b8__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:08,795 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__84fefa2c_f073_40d4_a507_3c9703feac47__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:08,795 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:08] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2ae79185_918c_4efa_887a_85e58e9f82db__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:10,447 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-17 18:36:10,449 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-17 18:36:10,588 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__510a9055_cecf_4371_8fea_e67b29db1e1a__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:10,694 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__eb6ea49f_964c_416c_a92f_fb97b3d129f9__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:10,896 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e464f155_5e89_4911_b173_aae4734d597d__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:10,913 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3067d49b_aa1e_435a_88e6_a6c4428da1fe__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:10,914 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2c53fc64_1afb_45b0_b5c4_7f8e34cf9d1e__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:10,914 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:10] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8910de68_e2df_4198_8c7a_730506e4bb99__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:13,381 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-17 18:36:13,381 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-17 18:36:13,457 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0052f528_2964_48ce_958f_47a38775c0cd__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:13,639 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__de59b0e2_f546_4606_b80b_3042a66e31b9__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:13,776 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__630276a7_a780_4cf1_b1cb_b1fce7a43b06__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:13,776 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__41541882_9eea_447e_8b15_adba9d009d77__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:13,777 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bed40f6a_af6b_469f_aa3e_8723720695bc__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:13,777 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:13] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e2c24d1c_c095_4d23_ac5c_783108b5617e__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:18,843 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-17 18:36:18,844 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:18] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-17 18:36:18,920 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:18] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1563a2ce_ca0e_456f_a357_feea398df6fd__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:19,111 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c8b48e22_660c_46e0_999b_58c675aa75ee__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:19,229 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__223f6136_7edc_4984_8f98_a0afb6d174de__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:19,230 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3af0200c_e9f4_4c94_980e_fead227a4022__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:19,244 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b2fca12e_9304_4c2b_b93d_20e0489b4f53__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:19,244 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__80df026c_14a8_4772_b2c0_495ca4b78756__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:25,379 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-17 18:36:25,379 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-17 18:36:25,451 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__858e84e7_fb4d_486b_8e9c_e71aef8574ce__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:25,646 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9b5372c8_fac6_479e_a682_1ffddb057379__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:25,781 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7aa2905b_4cea_4522_8db1_0037923ba1b1__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:25,788 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3c26873b_defc_429e_b9f0_8f629b535c91__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:25,804 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__614fe0bc_8e25_4912_a5e7_8ec556c70bb1__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:25,806 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__905da996_eb62_46d7_8432_617b28dbb389__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:29,191 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-17 18:36:29,191 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-17 18:36:29,263 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__2ac9dc39_909b_4585_abfa_118b10f20746__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:29,441 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0f2981a2_598f_4b34_bd27_5c802d206140__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:29,575 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0767c4f3_3cbe_47fe_99ef_77e5a2967972__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:29,575 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__eb7ffd8c_8f3b_42ce_aae9_81f58898b4a4__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:29,578 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__484d62d6_a75e_4e5f_9825_d95eab88358d__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:29,585 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:29] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ec74298b_5ac8_40f3_a37b_ae457ef020c2__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:58,647 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:58] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:36:58,731 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:58] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ec5f4d69_7eda_4a65_8aaa_c0833d4985a9__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:58,897 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:58] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__361103a7_237e_438e_9b77_08a3021783db__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:59,046 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f0caf157_898b_4591_abe5_8f13048a57b0__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:59,046 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__028c49d1_1966_4341_95b7_23592016342a__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:59,048 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ab52b1e6_3fb4_4f0e_ae09_0b60f71152f5__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:36:59,050 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:36:59] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e11f48f1_6507_408a_a2ba_31a368f17829__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:38:24,286 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-17 18:38:24,286 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-17 18:38:39,944 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:39] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:38:40,045 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:40] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__91eb9591_ecf1_4821_adc5_e861cbcfacd7__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:38:40,184 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:40] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__88243e24_b1b7_4ed7_83d3_c5fc4f884fc8__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:38:40,352 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:40] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5de8466f_ccee_41c7_aaa9_120c18567f01__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:38:40,355 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:40] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3e9a9a30_b866_4c78_8c3e_7a391ec3e4e0__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:38:40,361 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:40] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6a5bf611_7f03_46af_b244_28d1f33ed4aa__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:38:40,363 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:38:40] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0d0b8376_a728_4189_9f13_69b0ddf86eee__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:45:20,125 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-17 18:45:20,125 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-17 18:45:55,144 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:45:55] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-17 18:45:55,399 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:45:55] "GET /login HTTP/1.1" 200 -
+2026-06-17 18:48:26,707 - schoolportaal - INFO - Successful login: piet (role: leerling)
+2026-06-17 18:48:26,710 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-17 18:48:26,719 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:26] "GET /leerling HTTP/1.1" 200 -
+2026-06-17 18:48:26,946 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:26] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f2f5d5a7_79a2_4faa_9350_b4e6408d360c__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:27,259 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7fea7783_af37_4395_8bd9_f1ab0538fdd2__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:27,259 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__94d717a0_c8e5_4caf_b962_75a9605426b3__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:27,298 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__acede026_ded7_4415_8b8c_abf800ef8664__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:27,301 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__841d56f7_87f5_480e_a637_2becdc2eb1b1__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:27,305 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7f6c0233_b774_45a9_82c0_ce370d807101__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:30,744 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:30] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-17 18:48:30,985 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d6dda2c0_c09f_4b3b_b419_50b89ee249a2__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:31,006 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:31] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a212b392_b6e1_447a_b30a_5b4ca4be03f3__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:31,136 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:31] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1e3070da_7680_422d_b9af_b944ee2b0b5a__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:31,137 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:31] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fe124c1b_6fa7_42f2_a37f_26da7d027180__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:31,138 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:31] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6af5c8c8_04cd_4ecc_a069_7cb526193d14__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:31,144 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:31] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f5c33103_1381_473f_a3bf_fdb9e11cef01__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:37,792 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:37] "GET /leerling/cijfers HTTP/1.1" 200 -
+2026-06-17 18:48:37,872 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:37] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__433f4996_efa5_4502_a8aa_9d12457648a1__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:38,037 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:38] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5c626ff6_dbb5_495a_ae8f_362eae7b03dd__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:38,179 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:38] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7238e99c_bf61_40c6_bf8c_013f2b914129__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:38,184 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:38] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bf89db8a_b206_4f31_a86c_7129734ac662__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:38,188 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:38] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1019f703_d42f_4655_b9bb_0882025fa033__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:38,191 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:38] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__63a70672_f353_4005_a04d_40be516a50d7__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:38,873 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:38] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-17 18:48:39,040 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:39] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7d4a05d5_9c2c_4d9a_a192_1bac316eca78__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:39,123 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:39] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1da4ed4d_3779_4498_9955_ddcf1cb7bba7__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:39,254 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:39] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fe3779ea_c152_400a_9ebc_61062c19a551__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:39,260 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:39] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__09dde848_23b2_44f1_b9c3_6e03f03a993d__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:39,261 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:39] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ac68e8f9_7425_4a67_a41a_7992b40ec0c7__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:39,263 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:39] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__00a03952_aefa_4c53_aa79_d5c795e87d24__5 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:50,977 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:50] "POST /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-17 18:48:51,055 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__835a9485_7739_4505_b1bd_42be6a4342c6__0 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:51,232 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__efd28629_f0e9_4c1c_8dea_353e12a26aad__1 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:51,371 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ba98ede7_f1aa_436c_bec3_f526668e101b__2 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:51,372 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__60c44cda_0bc2_4197_80a2_bd6330d81367__3 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:51,379 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c60e57a0_20b0_412c_b039_1149f1433e4c__4 HTTP/1.1[0m" 204 -
+2026-06-17 18:48:51,380 - werkzeug - INFO - 127.0.0.1 - - [17/Jun/2026 18:48:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__037e996a_d10e_4265_9e8a_10da0060e822__5 HTTP/1.1[0m" 204 -
+2026-06-18 13:31:19,827 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.102.18.128:8080
+2026-06-18 13:31:19,829 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 13:51:03,154 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.102.18.128:8080
+2026-06-18 13:51:03,154 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 14:07:05,835 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.102.18.128:8080
+2026-06-18 14:07:05,836 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 20:25:43,454 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-18 20:25:43,454 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 20:26:10,346 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:10] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-18 20:26:10,363 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:10] "GET /login HTTP/1.1" 200 -
+2026-06-18 20:26:11,622 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:11] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6153078c_0073_403c_a359_7141d634e85b__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:26:11,946 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:11] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__768c2dbd_bc8a_43ea_98de_a3c12decdf11__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:26:11,953 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:11] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a85020ab_4a8a_48df_ad98_ef447f567233__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:26:12,056 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:12] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__643542c1_5258_463a_9a89_463d857c3711__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:26:12,121 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:12] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bbbbdd2c_0ed6_45f0_b826_a49e050d4bc7__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:26:12,129 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:12] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9d5dcd1a_f261_48fa_b8ac_23c836e0d188__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:26:13,632 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:13] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:26:34,285 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:26:34,292 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:34] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:26:36,356 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:36] "GET /docent HTTP/1.1" 200 -
+2026-06-18 20:26:38,437 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:26:38] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:27:04,151 - schoolportaal - INFO - Successful login: piet (role: leerling)
+2026-06-18 20:27:04,163 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:27:04] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:27:06,309 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:27:06] "GET /leerling HTTP/1.1" 200 -
+2026-06-18 20:27:08,373 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:27:08] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 20:28:45,008 - schoolportaal - INFO - Successful login: piet (role: leerling)
+2026-06-18 20:28:45,016 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:28:45,037 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "GET /leerling HTTP/1.1" 200 -
+2026-06-18 20:28:45,219 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b557a967_3e55_4456_a1a2_fe1bf13e2d84__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:45,531 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9a31b7bf_2c3f_426b_b57c_8f4b5fa56fad__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:45,535 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3b024f91_2890_4c75_a206_24a4abf83538__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:45,540 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b20b2f2f_ea61_419c_bdca_bafe3b34b295__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:45,552 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5486f7a8_db31_40af_ba54_804e617b7d35__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:45,557 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1deaf624_8b60_4503_a983_10a57d998167__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:45,872 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:45] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:28:47,223 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 20:28:47,514 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b90dbb60_6b2a_42df_8e53_9c4d5adbfa01__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:47,681 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bbff6312_07e8_430f_adb5_ca1fc94fd5d5__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:47,681 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__95787bf6_7b69_4899_be42_f68b1f78143c__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:47,697 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d266e370_615a_4fe4_b25e_8daff210b98e__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:47,703 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__638e3bb5_ca22_41c6_a74c_3d9fb5eecd3e__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:47,704 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:47] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__66313d99_8b3f_48c7_a4e8_e2703e3e21a9__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:28:48,031 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:28:48] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:29:05,007 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:05] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-18 20:29:05,268 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:05] "GET /login HTTP/1.1" 200 -
+2026-06-18 20:29:26,135 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:26] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-18 20:29:26,508 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:26] "GET /leerling HTTP/1.1" 200 -
+2026-06-18 20:29:27,116 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1e60a99a_d28c_488e_a5e5_ac2e103fa14d__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:27,429 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e9bd7dbc_f409_4f31_b77e_ed146541ba3d__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:27,435 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0f8912cf_b5eb_4b1f_9685_7513d7a32d39__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:27,481 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4150a0b8_310f_4fe5_aa2e_02ec286d247a__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:27,531 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8cc480a2_a341_4e71_97a1_691f8df6b050__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:27,535 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1627d11d_1f18_4b4d_8e14_eab5b2e165c9__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:28,353 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:28] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:29:29,852 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:29] "[32mGET /uitloggen HTTP/1.1[0m" 302 -
+2026-06-18 20:29:30,155 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "GET /login HTTP/1.1" 200 -
+2026-06-18 20:29:30,618 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7ec25726_e9d9_4b3f_b8cc_aa9c61082599__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:30,630 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bca95312_8d63_480f_bfba_a7f2680744e4__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:30,641 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__c3112da5_44b0_4d97_8fa6_9e345ef87492__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:30,646 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5449c367_ccf7_4fab_b841_309b6d2b7134__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:30,665 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__7d45c4b1_a4ca_4f1b_a64b_c58f3229ba1c__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:30,667 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f1d5d858_8e25_45f9_a74f_41f71c96c502__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:29:30,993 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:30] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:29:42,654 - schoolportaal - INFO - Successful login: ialbracht (role: docent)
+2026-06-18 20:29:42,660 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:42] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:29:43,012 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:43] "GET /docent HTTP/1.1" 200 -
+2026-06-18 20:29:44,756 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:44] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:29:48,067 - schoolportaal - WARNING - Empty quiz_id in live_maak from user 2
+2026-06-18 20:29:48,069 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:48] "[32mPOST /docent/live/maak HTTP/1.1[0m" 302 -
+2026-06-18 20:29:48,338 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:29:48] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:30:18,880 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:18] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 20:30:19,235 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__60339354_dbe2_46f6_87a1_eb489d22b339__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:30:19,364 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b61695f9_2b8f_43f5_9da6_80ac30631e2c__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:30:19,367 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0d7a4cb8_b50c_4df8_9218_6fd5994d51fc__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:30:19,379 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d2daacd4_32c3_48c2_b972_45d3f2dea582__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:30:19,396 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__621f6298_f044_452f_9429_49d302ed0542__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:30:19,399 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e108afc8_93a1_4047_9ee8_a683c8a1df68__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:30:19,720 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:30:19] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:30:55,177 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-18 20:30:55,178 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 20:31:18,756 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:31:18,762 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:31:18] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:31:20,816 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:31:20] "GET /docent HTTP/1.1" 200 -
+2026-06-18 20:31:22,903 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:31:22] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:31:37,425 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:31:37,428 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:31:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:31:39,469 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:31:39] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:31:58,465 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:31:58,470 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:31:58] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:32:00,523 - schoolportaal - INFO - Live quiz created with PIN TEM2J5P4 by user 1 for quiz 1
+2026-06-18 20:32:00,526 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:00] "[32mPOST /docent/live/maak HTTP/1.1[0m" 302 -
+2026-06-18 20:32:02,576 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:02] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:32:04,634 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:04] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:32:18,850 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:32:18,854 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:18] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:32:20,892 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:20] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:32:22,937 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:22] "[32mPOST /docent/live/start/TEM2J5P4 HTTP/1.1[0m" 302 -
+2026-06-18 20:32:25,007 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:25] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:32:40,705 - schoolportaal - INFO - Successful login: piet (role: leerling)
+2026-06-18 20:32:40,708 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:40] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:32:42,765 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:42] "[32mPOST /leerling/quiz/spel HTTP/1.1[0m" 302 -
+2026-06-18 20:32:44,824 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:44] "GET /leerling/quiz/spelen/TEM2J5P4 HTTP/1.1" 200 -
+2026-06-18 20:32:46,876 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:32:46] "GET /leerling/quiz/spelen/TEM2J5P4 HTTP/1.1" 200 -
+2026-06-18 20:34:00,269 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:00] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 20:34:00,634 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:00] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6cb5ad9a_daf3_4aaa_ad2e_06130963e368__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:34:00,636 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:00] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__42e63f86_f5dd_4ade_be9a_87e4124d2631__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:34:00,950 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:00] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__18df5d40_f651_452a_a607_d0f58ee74bf4__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:34:01,005 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:01] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dc6b8cc0_6a33_42f4_bcc7_0c8827e5d310__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:34:01,049 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:01] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__129c9585_c72f_44eb_9eb3_196e2705f166__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:34:01,052 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:01] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dc0d72f6_8c65_4ab7_9d6d_621958d29189__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:34:01,988 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:01] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:34:11,308 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:11] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:34:12,947 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:12] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:34:14,719 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:14] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:34:18,760 - schoolportaal - INFO - Live quiz created with PIN 4A-0TNBY by user 2 for quiz 3
+2026-06-18 20:34:18,765 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:18] "[32mPOST /docent/live/maak HTTP/1.1[0m" 302 -
+2026-06-18 20:34:19,083 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:19] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:34:23,466 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:23] "GET /docent/live/scoreboard/4A-0TNBY HTTP/1.1" 200 -
+2026-06-18 20:34:25,956 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:25] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:34:29,202 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:29] "GET /docent/live/scoreboard/4A-0TNBY HTTP/1.1" 200 -
+2026-06-18 20:34:30,552 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:34:30] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:36:56,862 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-18 20:36:56,863 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 20:37:20,121 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:37:20,126 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:20] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:37:22,213 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:22] "GET /docent HTTP/1.1" 200 -
+2026-06-18 20:37:24,262 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:24] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:37:48,565 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:37:48,568 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:37:50,637 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:50] "GET /docent HTTP/1.1" 200 -
+2026-06-18 20:37:52,700 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:52] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:37:55,877 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:37:55,880 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:55] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:37:57,946 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:37:57] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:38:00,010 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:38:00] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:39:15,407 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:15] "GET /login HTTP/1.1" 200 -
+2026-06-18 20:39:15,769 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:15] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__edacf3ce_d31e_42ee_8b88_476a16255ade__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:39:15,771 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:15] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__500fd851_2d17_4d3c_af2e_3fb578b8c7fb__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:39:16,095 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:16] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ac21e42a_6839_42dd_ad3d_bc6a89e03999__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:39:16,140 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:16] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ec21f435_77cc_4d21_8ed0_53f14123d5cb__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:39:16,172 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:16] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__57cfb2d9_2a9d_4c58_b358_9b3e05e90dcd__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:39:16,179 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:16] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__4af63c5f_e83d_41db_8864_1742539d0b2f__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:39:17,120 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:17] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:39:20,653 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:20] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:39:22,315 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:22] "GET /docent/klassen HTTP/1.1" 200 -
+2026-06-18 20:39:23,534 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:23] "GET /docent/toetsen HTTP/1.1" 200 -
+2026-06-18 20:39:24,045 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:24] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:39:27,214 - schoolportaal - INFO - Live quiz created with PIN 4OADBAYL by user 2 for quiz 3
+2026-06-18 20:39:27,215 - schoolportaal - INFO - Live quiz 4OADBAYL auto-started by user 2
+2026-06-18 20:39:27,218 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:27] "[32mGET /docent/live/start_quiz/3 HTTP/1.1[0m" 302 -
+2026-06-18 20:39:27,436 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:27] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 20:39:30,744 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:39:30] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:40:48,679 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:40:48,695 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:40:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:40:50,750 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:40:50] "[32mPOST /docent/quizzen HTTP/1.1[0m" 302 -
+2026-06-18 20:40:52,810 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:40:52] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:40:54,896 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:40:54] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:41:16,095 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:41:16,099 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:41:16] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:41:18,138 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:41:18] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:42:00,616 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:42:00,619 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:00] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:42:02,685 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:02] "[32mPOST /docent/quizzen HTTP/1.1[0m" 302 -
+2026-06-18 20:42:04,740 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:04] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:42:06,800 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:06] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:42:31,474 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:42:31,478 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:31] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:42:33,538 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:33] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:42:51,077 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "GET /login HTTP/1.1" 200 -
+2026-06-18 20:42:51,239 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b3677182_6b00_4dc4_8ff0_076964c43d33__0 HTTP/1.1[0m" 204 -
+2026-06-18 20:42:51,311 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d20ccc88_b3f0_4e38_aa09_346d20bb8f35__1 HTTP/1.1[0m" 204 -
+2026-06-18 20:42:51,515 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__5e7cf27f_8ec9_4860_81f8_2950df5f954b__2 HTTP/1.1[0m" 204 -
+2026-06-18 20:42:51,543 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a3c12f8d_a254_4767_bb4d_9bd46ae9a999__4 HTTP/1.1[0m" 204 -
+2026-06-18 20:42:51,546 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__475e14b2_96a7_480c_a94f_8e5081ee07df__3 HTTP/1.1[0m" 204 -
+2026-06-18 20:42:51,561 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__59d73ef3_fd6d_4f74_9dac_0a83cd8b03d1__5 HTTP/1.1[0m" 204 -
+2026-06-18 20:42:51,885 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:42:51] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 20:43:37,560 - schoolportaal - INFO - Successful login: maartsen (role: docent)
+2026-06-18 20:43:37,567 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:43:37] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 20:43:39,608 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:43:39] "[32mPOST /docent/quizzen HTTP/1.1[0m" 302 -
+2026-06-18 20:43:41,667 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:43:41] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:43:43,772 - schoolportaal - INFO - Quiz 4 deleted by user 1
+2026-06-18 20:43:43,776 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:43:43] "[32mPOST /docent/quiz/verwijder/4 HTTP/1.1[0m" 302 -
+2026-06-18 20:43:45,904 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:43:45] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:44:58,655 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:44:58] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:45:07,504 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:45:07] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:48:59,143 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-18 20:48:59,144 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 20:49:50,023 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:49:50] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:51:16,550 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:51:16] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:51:19,683 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:51:19] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 20:51:21,865 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 20:51:21] "GET /docent/quizzen HTTP/1.1" 200 -
+2026-06-18 21:30:46,822 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-18 21:30:46,822 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 21:40:18,690 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:18] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:40:19,105 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1fae3b03_8703_4c50_907c_3422c9ff9b0b__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:19,107 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e987faeb_d080_4688_a1f9_eed4c593ffde__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:19,418 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ce1ac7c4_4d5d_4f52_bd02_411348daf10a__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:19,485 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6a5c7a38_3ce8_479e_ac86_4380e0604a56__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:19,515 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8631126a_036b_46db_96b2_839066408822__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:19,517 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:19] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ec2a3bfb_f62d_4c5a_bf1f_01644418c9d5__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:20,660 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:20] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 21:40:22,333 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:22] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:22,731 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:22] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9de2f38d_817d_4163_bb5a_1ba8c9415e47__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:23,663 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:23] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:23,862 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:23] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__09737c4a_9a4a_4abc_bf8b_e80a0dcd93bf__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:23,864 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:23] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fac279e3_e573_4468_8514_7904eb79d944__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:23,866 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:23] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__228c9612_b184_432d_a106_71e2e25b72ec__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:23,868 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:23] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__054a9fa1_e9d9_4317_aaee_aa0bfc91db56__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:24,170 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__3e5e3da4_0e20_44b5_bd4f_84785d114d94__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:24,178 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b68baf83_c42a_4597_90fe_408fa1811798__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:24,544 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:24] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:24,653 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__af6d431f_a033_4144_8ff3_38cdaf8a231c__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:24,790 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fab569b7_f92a_4db9_9351_65f6fb16cc4e__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:25,602 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:25] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:25,730 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__09e2d8c8_be06_4d77_9a86_f53ed28ae849__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:25,732 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8d913d63_4966_4351_97db_ef856318abf6__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:25,732 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:25] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__85b2570c_0299_472c_9486_5713af1a11cd__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:26,042 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:26] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fd5005da_aa86_4da9_8a35_facedf3e2a95__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:26,049 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:26] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__464d5e8b_2523_4c43_873e_2aef4c8e0b0b__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:26,071 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:26] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a2373afb_5569_4aa2_b644_786e5639723c__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:26,388 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:26] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 21:40:26,776 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:26] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:26,947 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:26] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e1ec79d3_a21b_476b_bea8_0f1b4a891e21__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:27,216 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__b8f0439e_967b_44d6_ab19_aefe184d4fe8__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:27,221 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fe9b4983_952e_43e9_94e4_fd044acce4fc__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:27,242 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1c1e9b4c_17d0_40b3_b572_5ae4c578b2b0__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:27,243 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9a9d55d5_cad3_4c6e_b447_1de86ec0e3e5__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:27,248 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__ca70e673_b67e_4157_9a26_79420af20d17__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:30,184 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:30,314 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__bfdad83c_0387_4b98_8ac4_474f99859572__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:30,426 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6956fb90_87cc_46d4_823d_ca131407d28a__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:30,647 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9d83a2ec_7a40_476c_85f0_15ebf18e7374__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:30,649 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a7a1e85b_a333_401d_aad3_b482848051b6__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:30,655 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f61526b4_a8af_4a49_97df_9d88e691758f__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:30,661 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:30] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__40876c42_5564_4f8e_a779_b06ab8c988bb__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:32,966 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:32] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:40:33,149 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__1b1488ac_732b_42c3_a17b_080bf479c67f__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:33,317 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__483a95b1_10c4_4499_8db9_d484854d8c95__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:33,470 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e06a6b2f_f66f_4b4d_b149_4b7b2741c89a__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:33,473 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a58408c4_857f_4dec_b5bf_5c8baff3134a__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:33,482 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__f36f4185_8977_415d_bbc6_9210e8a6399a__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:33,500 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e82c021a_bac3_446f_b251_171ec4348e98__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:40:33,817 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:40:33] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 21:41:23,108 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.2.14:8080
+2026-06-18 21:41:23,113 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-18 21:41:23,904 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:23] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:41:24,569 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d5fc0965_5135_439b_a333_f729b7992df9__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:24,592 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__dc649e9b_4182_45b8_9acb_22ffe13e4132__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:24,736 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__d515260e_4b03_4d48_bb12_521f45d1488a__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:24,778 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__13241793_48c7_4831_8cac_f50621f333bb__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:24,809 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__38d2fc1a_3436_4d9b_9f7e_39bc8dbe1074__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:24,814 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:24] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__888e25c2_571c_4a39_82ca_6b6cd84278cf__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:25,552 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:25] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
+2026-06-18 21:41:27,198 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-18 21:41:27,494 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__e2313649_ca3e_4950_8da0_842a0b6f0ac0__0 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:27,644 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__a10f9a7b_095b_4ed6_ad94_5e48b6a3da0a__1 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:27,650 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9d826425_fb33_4928_a707_7bcff7f74ffb__2 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:27,652 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9905e033_587e_45b4_b89a_ef87d2d446c6__3 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:27,678 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__6dab8aea_cd51_420f_987b_21b6429c7296__4 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:27,679 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:27] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__fbf165d9_1cb5_417a_8d86_34a284e20635__5 HTTP/1.1[0m" 204 -
+2026-06-18 21:41:49,710 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:49] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:41:52,551 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:52] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:41:53,764 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:53] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:41:54,024 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:54] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:41:54,246 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:54] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:41:55,113 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-18 21:41:55,116 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:55] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-18 21:41:56,715 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-18 21:41:56,715 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:56] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-18 21:41:57,726 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-18 21:41:57,728 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:57] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-18 21:41:58,679 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-18 21:41:58,681 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:58] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-18 21:41:59,067 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-18 21:41:59,067 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:41:59] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-18 21:42:49,625 - flask-limiter - INFO - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: login
+2026-06-18 21:42:49,625 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:42:49] "[31m[1mGET /login HTTP/1.1[0m" 429 -
+2026-06-18 21:42:51,249 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:42:51] "GET /login HTTP/1.1" 200 -
+2026-06-18 21:43:07,910 - schoolportaal - INFO - Successful login: ialbracht (role: docent)
+2026-06-18 21:43:07,914 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+2026-06-18 21:43:07,933 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:07] "GET /docent HTTP/1.1" 200 -
+2026-06-18 21:43:16,028 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:16] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 21:43:17,510 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:17] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 21:43:18,824 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:18] "GET /docent/live HTTP/1.1" 200 -
+2026-06-18 21:43:53,645 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:53] "[32mGET / HTTP/1.1[0m" 302 -
+2026-06-18 21:43:53,980 - werkzeug - INFO - 127.0.0.1 - - [18/Jun/2026 21:43:53] "GET /docent HTTP/1.1" 200 -
+2026-06-19 10:17:00,174 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.102.18.128:8080
+2026-06-19 10:17:00,175 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-06-19 10:17:20,333 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:20] "GET /leerling/quiz/spel HTTP/1.1" 200 -
+2026-06-19 10:17:20,971 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:20] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__45d1c5f3_3eaf_4337_adbc_0ea1fd68bbca__0 HTTP/1.1[0m" 204 -
+2026-06-19 10:17:20,983 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:20] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__8e6bfd7d_09db_4716_a8f8_e5c988926b6f__1 HTTP/1.1[0m" 204 -
+2026-06-19 10:17:21,303 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:21] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__0ce450ad_c7d1_40ab_8aea_eec65743345d__2 HTTP/1.1[0m" 204 -
+2026-06-19 10:17:21,383 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:21] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__9db8a585_eb95_4371_a123_a30b2fbff25f__3 HTTP/1.1[0m" 204 -
+2026-06-19 10:17:21,434 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:21] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__422e45ad_b608_4ca7_ade5_495ad931a4b1__4 HTTP/1.1[0m" 204 -
+2026-06-19 10:17:21,437 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:21] "[35m[1mGET /hybridaction/zybTrackerStatisticsAction?data={}&__callback__=__cb__zybTrackerStatisticsAction__df72da8f_d898_4311_88a1_e8747a2cd75e__5 HTTP/1.1[0m" 204 -
+2026-06-19 10:17:22,283 - werkzeug - INFO - 127.0.0.1 - - [19/Jun/2026 10:17:22] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 204 -
